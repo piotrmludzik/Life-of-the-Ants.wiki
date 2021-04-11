@@ -1,0 +1,1 @@
+Life of the Ants Wiki: [Home](Home) | [Exercise](Exercise) | [Diagrams](Diagrams)
